@@ -1,0 +1,6 @@
+opencv-contrib-python>=4.8.0,<5
+numpy>=1.21.0
+# msgpack 1.x removed an argument that msgpack-rpc-python still passes;
+# 0.5.6 installs without a compiler (pure-Python fallback)
+msgpack-rpc-python==0.4.1
+msgpack==0.5.6

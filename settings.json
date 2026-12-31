@@ -1,0 +1,64 @@
+{
+  "SeeDocsAt": "https://github.com/Microsoft/AirSim/blob/master/docs/settings.md",
+  "SettingsVersion": 1.2,
+  "SimMode": "Multirotor",
+  
+  "ClockSpeed": 1,
+  
+  "Vehicles": {
+    "Drone1": {
+      "VehicleType": "SimpleFlight",
+      "X": 0, "Y": 0, "Z": -2,
+      "Yaw": 0,
+      
+      "Cameras": {
+        "front_center": {
+          "CaptureSettings": [
+            {
+              "ImageType": 0,
+              "Width": 640,
+              "Height": 480,
+              "FOV_Degrees": 90
+            }
+          ],
+          "X": 0.25, "Y": 0.00, "Z": -0.10,
+          "Pitch": -15, "Roll": 0, "Yaw": 0
+        },
+        "bottom_center": {
+          "CaptureSettings": [
+            {
+              "ImageType": 0,
+              "Width": 640,
+              "Height": 480,
+              "FOV_Degrees": 90
+            }
+          ],
+          "X": 0.00, "Y": 0.00, "Z": 0.10,
+          "Pitch": -90, "Roll": 0, "Yaw": 0
+        }
+      }
+    }
+  },
+  
+  "CameraDefaults": {
+    "CaptureSettings": [
+      {
+        "ImageType": 0,
+        "Width": 640,
+        "Height": 480,
+        "FOV_Degrees": 90,
+        "AutoExposureSpeed": 100,
+        "MotionBlurAmount": 0
+      }
+    ]
+  },
+  
+  "Recording": {
+    "RecordOnMove": false,
+    "RecordInterval": 0.05
+  },
+
+  "ApiServerPort": 41451,
+  "LocalHostIp": "127.0.0.1"
+}
+

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# generated output
+demo_output/
+webcam_detection_*.png
+screenshots/
+
+# AirSim / Unreal binaries
+Blocks/
+AirSim/
